@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ajakan Nonton Spesial</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HALAMAN 1: HOME -->
+    <div id="halaman-home" class="card">
+        <h1>Halo sayang, kamu mau ikut nonton film?</h1>
+        <button class="btn" id="btn-selanjutnya">Selanjutnya</button>
+    </div>
+
+    <!-- HALAMAN 2: PILIHAN FILM -->
+    <div id="pilih-film" class="card hidden">
+        <h1>Mau nonton film apa?</h1>
+        <button class="btn btn-avengers" id="btn-avengers">Avengers: Doomsday</button>
+        <button class="btn btn-re" id="btn-re">Resident Evil</button>
+    </div>
+
+    <!-- HALAMAN 3: PILIHAN BIOSKOP (AVENGERS) -->
+    <div id="pilih-bioskop" class="card hidden">
+        <h1>Pilih tipe studio bioskop favoritmu:</h1>
+        <button class="btn btn-studio" data-studio="Satin Class">Satin class</button>
+        <button class="btn btn-studio" data-studio="Velvet Class">Velvet class</button>
+        <button class="btn btn-studio" data-studio="Reguler">Reguler</button>
+        <button class="btn btn-studio" data-studio="Screen X">Screen X</button>
+        <button class="btn btn-studio" data-studio="4DX">4DX</button>
+    </div>
+
+    <!-- HALAMAN FINISH -->
+    <div id="halaman-selesai" class="card hidden">
+        <h1 id="pesan-sukses"></h1>
+        <button class="btn" onclick="location.reload()">Mulai Lagi</button>
+    </div>
+
+    <!-- LAYAR JUMPSCARE (SANGAT SERAM) -->
+    <div id="jumpscare-screen" class="hidden">
+        <!-- Gambar Zombie Seram Menggunakan URL Gambar Publik Terbuka -->
+        <img id="zombie-img" src="https://unsplash.com" alt="Zombie">
+        <div class="scream-text">KENA DEH!</div>
+    </div>
+
+    <!-- AUDIO JUMPSCARE -->
+    <audio id="scream-audio" src="https://google.com" preload="auto"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
